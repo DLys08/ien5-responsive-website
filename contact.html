@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NordTrail Gear - Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">NordTrail Gear</a>
+      <button type="button" class="menu-toggle" id="menu-toggle">Menu</button>
+      <nav class="main-nav" id="main-nav">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Gear &amp; Routes</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="theme-toggle" id="theme-toggle">Dark Mode</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section>
+        <h1>Contact</h1>
+        <p>Send a message if you have a question about the gear list or route ideas.</p>
+      </section>
+
+      <section>
+        <div class="cards-grid">
+          <div class="info-box">
+            <h2>Project Info</h2>
+            <p>Location: Klaipeda, Lithuania</p>
+            <p>Email: contact@nordtrail-example.lt</p>
+            <p>Hours: Mon - Fri, 10:00 - 17:00</p>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <h2>Send a Message</h2>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name">
+              <small class="error-text" id="name-error"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com">
+              <small class="error-text" id="email-error"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Write your message"></textarea>
+              <small class="error-text" id="message-error"></small>
+            </div>
+
+            <button type="submit" class="btn">Send</button>
+            <p id="form-status"></p>
+          </form>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>NordTrail Gear - Student Web Project (Klaipeda)</p>
+      <p>Email: contact@nordtrail-example.lt</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
